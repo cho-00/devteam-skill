@@ -1,7 +1,6 @@
 # devteam
 
-An AI coding skill that takes a finished plan and builds it all the way through. It is the skill I use most when developing.
-
+An AI coding skill that takes a finished plan and builds it all the way through.
 ## Why I made it
 
 When you hand an AI a large job in one go, it is hard to tell how far it has got, and hard to undo when unwanted changes slip in.
