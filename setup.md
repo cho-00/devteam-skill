@@ -27,7 +27,7 @@ Claude Code asks for permission before writing files under `.claude/`, `~/.claud
 
 ## 3. Tools other than Claude Code
 - The files below are user settings, so they **apply to every project**. Say so and get approval before writing. If a file already exists, do not overwrite it; only add the entry.
-- Both block commands that start with `git push`. They may miss a command with options first, such as `git -C <path> push`, so keep following the rule not to push.
+- They block commands that start with `git push`. They may miss a command with options first, such as `git -C <path> push`, so keep following the rule not to push.
 - Reading secret files such as `.env` is not blocked by settings here; follow the rule.
 
 Codex: `~/.codex/rules/default.rules`
@@ -49,5 +49,15 @@ decision = "deny"
 priority = 100
 denyMessage = "Only the user pushes"
 ```
+
+Antigravity CLI: `~/.gemini/antigravity-cli/settings.json`
+```json
+{
+  "permissions": {
+    "deny": ["command(git push)", "command(regex:git push( .*)?)"]
+  }
+}
+```
+The first rule is for macOS and Linux, the second for Windows shells. On Windows, a push chained after another command (`cd x && git push`) may not be blocked.
 
 Other tools: no confirmed way to block pushes. Say that nothing blocks them and simply follow the rule.
