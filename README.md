@@ -40,7 +40,7 @@ Claude Code:
 git clone https://github.com/cho-00/devteam-skill.git "$HOME\.claude\skills\devteam"
 ```
 
-Codex, Gemini CLI and VS Code Copilot (shared folder):
+Codex, Antigravity CLI, Gemini CLI and VS Code Copilot (shared folder):
 
 ```powershell
 git clone https://github.com/cho-00/devteam-skill.git "$HOME\.agents\skills\devteam"
@@ -58,7 +58,8 @@ It follows [Agent Skills](https://agentskills.io/specification) (`SKILL.md`), an
 |---|---|
 | Claude Code, VS Code Copilot | `/devteam` |
 | Codex | `$devteam` |
-| Gemini CLI | Say "use the devteam skill" |
+| Antigravity CLI | `/devteam` |
+| Gemini CLI | Say "use the devteam skill". Replaced by Antigravity CLI for unpaid and Google One users |
 
 For features that differ between tools, such as plan mode and subagents, the "Environment" table in [SKILL.md](SKILL.md) says what to do instead.
 
